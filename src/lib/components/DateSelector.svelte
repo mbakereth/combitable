@@ -354,7 +354,7 @@
             onclick={() => yearForward(1)} 
             role="button" onkeyup={(e) => {keyEvent(e, () => yearForward(1))}}><ForwardIcon></ForwardIcon></span>
             <span tabindex="0" style="{zIndexStyle}" class="join-item cursor-pointer p-1" 
-            onclick={() => yearForward(1)} role="button" 
+            onclick={() => yearForward(10)} role="button" 
             onkeyup={(e) => {keyEvent(e, () => yearForward(10))}}><FastForwardIcon></FastForwardIcon></span>
         </div>
     </div>
